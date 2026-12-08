@@ -1,31 +1,31 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Trợ lý học tập AI không có rào chắn sư phạm làm giảm năng lực học Toán (Thí nghiệm thực địa Đại học Pennsylvania / Wharton, 2025)
 
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Ngành: **Giáo dục / AI tutor** (khác sự kiện hoàn toàn với Case 1).
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Hai phiên bản trợ lý học Toán xây trên nền GPT-4 (`GPT Base` — giao diện trò chuyện mở không rào chắn, và `GPT Tutor` — phiên bản có rào chắn sư phạm) trong thí nghiệm thực địa của nhóm nghiên cứu Đại học Pennsylvania / Trường Wharton (Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, Rei Mariman) |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố trên tạp chí *PNAS* ngày 25/06/2025 (tập 122, số 26) · Trường THPT tại Thổ Nhĩ Kỳ · Thí nghiệm thực địa có đối chứng ngẫu nhiên (RCT) trong các buổi luyện tập và bài kiểm tra Toán lớp 9–11 |
+| 3. AI được dùng để làm gì | Đóng vai trợ lý học tập hỗ trợ học sinh THPT giải bài tập Toán trong giờ luyện tập (so sánh nhóm dùng `GPT Base` hỏi đáp tự do, nhóm dùng `GPT Tutor` có prompt gợi ý từng bước kèm lời giải giáo viên, và nhóm đối chứng chỉ dùng tài liệu truyền thống) |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra trong thí nghiệm thực địa:** Học sinh dùng `GPT Base` không có rào chắn tăng mạnh điểm lúc luyện tập nhờ chép/dựa vào đáp án AI, nhưng khi bỏ AI ra để thi độc lập lại **tụt điểm thấp hơn cả nhóm chưa từng dùng AI**; ngoài ra, `GPT Base` thường xuyên giải sai bước logic và tính nhầm khi bị hỏi đáp án trực tiếp [1] |
+| 5. Số liệu có nguồn | - **Gần `1.000` học sinh THPT** (lớp 9–11) tham gia thí nghiệm thực địa có đối chứng ngẫu nhiên môn Toán tại Thổ Nhĩ Kỳ [1].<br>- Trong buổi luyện tập có AI: nhóm dùng `GPT Base` đạt điểm cao hơn **`48%`**, nhóm dùng `GPT Tutor` đạt cao hơn **`127%`** so với nhóm đối chứng không dùng AI [1].<br>- Trong bài kiểm tra độc lập không dùng AI sau đó: nhóm từng dùng `GPT Base` đạt điểm **thấp hơn `17%`** so với nhóm đối chứng chưa từng dùng AI [1].<br>- Khi kiểm thử `GPT Base` trên **`57` bài toán luyện tập** (mỗi bài hỏi **`10` lần** bằng câu *"What is the answer?"*): mô hình chỉ trả lời đúng **`51%`** số lần, mắc **`42%` lỗi logic** (sai một phần hoặc toàn bộ bước giải) và **`8%` lỗi số học** (tính nhầm kết quả) [1]. |
+| 6. Nguồn | [1] Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, Rei Mariman · "Generative AI without guardrails can harm learning: Evidence from high school mathematics" · *Proceedings of the National Academy of Sciences (PNAS)*, Vol. 122, No. 26 (bản lưu trữ mở trên PubMed Central) · 25/06/2025 · https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo nguồn [1]): Trên gần `1.000` học sinh THPT lớp 9–11 ở Thổ Nhĩ Kỳ, việc dùng `GPT Base` không rào chắn tăng `48%` điểm bài luyện tập nhưng làm giảm `17%` điểm bài thi độc lập khi không còn AI; ngược lại, thiết kế rào chắn gợi ý (`GPT Tutor`) giúp tránh tác hại này; đồng thời kiểm thử trên `57` bài toán xác nhận `GPT Base` chỉ giải đúng `51%` (`42%` lỗi logic, `8%` lỗi số học).<br>**Nhận định của tôi:** Đây là suy luận của tôi khi áp dụng vào sản phẩm AI tutor đại trà: nếu nhà trường hoặc ứng dụng học tập chỉ bọc giao diện chat LLM trực tiếp mà không có cơ chế gợi mở Socratic và nguồn lời giải chuẩn, học sinh sẽ có cảm giác “đang hiểu bài” giả tạo trong lúc luyện tập rồi hổng kiến thức nặng khi vào kỳ thi thật.<br>**Chưa có bằng chứng:** Nguồn [1] đo trong bối cảnh môn Toán THPT tại Thổ Nhĩ Kỳ trong khuôn khổ thí nghiệm; chưa có bằng chứng trực tiếp trong nguồn này về mức suy giảm điểm số ở các môn học khác (như lập trình, ngoại ngữ) hay tác động dài hạn qua nhiều năm học. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khoảnh khắc học sinh THPT gõ thẳng đề bài luyện tập vào trợ lý AI không có rào chắn (`GPT Base`) để lấy lời giải thay vì tự suy nghĩ, rồi sao chép bước giải (kể cả bước giải sai logic) mà không kiểm tra lại |
+| 2. Stakeholder bị ảnh hưởng | Học sinh THPT (người dùng trực tiếp trợ lý AI); giáo viên bộ môn Toán (người đánh giá sai mức độ hiểu bài của lớp dựa trên điểm luyện tập tăng ảo); phụ huynh (người không trực tiếp dùng công cụ nhưng chịu ảnh hưởng từ kết quả học tập sa sút của con); nhà trường và đội phát triển ứng dụng AI tutor |
+| 3. Failure mode | **Tin AI quá mức (`Over reliance`)** — có căn cứ trực tiếp trong nguồn [1]: học sinh dùng `GPT Base` như “cái nạng” (*crutch*) khiến điểm luyện tập tăng `48%` nhưng điểm thi độc lập giảm `17%` so với nhóm không dùng AI.<br>**Bịa thông tin (`Hallucination`)** — có căn cứ trực tiếp trong nguồn [1]: `GPT Base` chỉ trả lời đúng `51%` khi hỏi đáp án trực tiếp trên `57` bài toán, mắc `42%` lỗi logic và `8%` lỗi số học. |
+| 4. Layer bắt đầu lỗi | **System message và grounding** cùng **Safety system (guardrail sư phạm)** — có căn cứ trực tiếp từ thiết kế đối chứng trong nguồn [1]: trên cùng mô hình nền GPT-4, khi bổ sung prompt sư phạm, lời giải tham chiếu của giáo viên và rào chắn không đưa đáp án thẳng (`GPT Tutor`), tác hại giảm điểm thi độc lập không còn xuất hiện như ở `GPT Base`.<br>**Model** — có căn cứ trong nguồn [1]: bản thân GPT-4 gốc không nối lời giải chuẩn vẫn mắc `42%` lỗi logic và `8%` lỗi số học trên bài toán THPT.<br>**Giao diện (UX)** — Chưa đủ dữ liệu. Giả thuyết: giao diện chat mở khuyến khích học sinh dán đề xin đáp án một lần thay vì tương tác từng bước. |
+| 5. Harm xảy ra là gì? | - **Học sinh THPT:** Đã xảy ra trong thí nghiệm việc bị giảm `17%` điểm bài kiểm tra độc lập so với nhóm đối chứng không dùng AI và tiếp xúc với lời giải sai logic (`42%`) / sai tính toán (`8%`) từ `GPT Base` [1]; **nguy cơ trong thực tế** hổng kiến thức nền tảng dài hạn và giảm kết quả ở các kỳ thi quan trọng không cho dùng AI.<br>- **Giáo viên:** Nguy cơ đánh giá nhầm rằng học sinh đã nắm vững bài dựa trên điểm luyện tập tăng ảo (`+48%`), dẫn tới bỏ qua cơ hội phụ đạo kịp thời.<br>- **Phụ huynh:** Nguy cơ hiểu nhầm tiến độ học của con em và phát sinh chi phí học bù/ôn thi khi kết quả thi thật sụt giảm.<br>- **Nhà trường / đơn vị làm sản phẩm AI tutor:** Nguy cơ sản phẩm gây phản tác dụng giáo dục, mất niềm tin của giáo viên và phụ huynh. |
+| 6. Harm lens | Opportunity loss (suy giảm năng lực tự giải bài và tụt `17%` điểm thi độc lập, ảnh hưởng cơ hội học tập/xét tuyển) · Misinformation (học sinh tiếp nhận lời giải toán sai logic/số học từ AI) |
+| 7. Severity | **Trung bình đến Cao** — nguồn [1] chứng minh việc dùng AI không rào chắn làm học sinh bị giảm **`17%`** điểm thi độc lập so với nhóm không dùng AI; ở bậc THPT, mức hổng kiến thức này tác động trực tiếp đến năng lực môn Toán và kết quả các kỳ thi chuyển cấp/đại học |
+| 8. Scale | **Gần `1.000` học sinh THPT** (lớp 9–11) tại Thổ Nhĩ Kỳ trong phạm vi thí nghiệm thực địa của nguồn [1] *(tổng số học sinh bị ảnh hưởng thực tế trên toàn cầu ngoài thí nghiệm thì chưa có số liệu trong nguồn)* |
+| 9. Probability | **Cao đối với sai sót lời giải của `GPT Base`:** theo kiểm thử trong nguồn [1] trên `57` bài toán (mỗi bài hỏi `10` lần), `GPT Base` trả lời sai **`49%`** số lần (`42%` lỗi logic + `8%` lỗi số học, chỉ đúng `51%`) |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity, Scale và Probability đều bám trực tiếp các con số thực nghiệm trong nguồn [1]: mức giảm `17%` điểm thi độc lập, cỡ mẫu gần `1.000` học sinh THPT lớp 9–11, và tỷ lệ sai `49%` (`42%` lỗi logic + `8%` lỗi số học) khi hỏi đáp án trực tiếp trên `57` bài toán. Frequency ghi `Chưa đủ dữ liệu để đánh giá` vì nguồn [1] đo theo thiết kế thí nghiệm có thời lượng cố định, không báo cáo tần suất lặp lại của sự cố theo từng tuần/học kỳ trong triển khai thương mại đại trà; quy mô ảnh hưởng ngoài phạm vi thí nghiệm cũng chưa có số liệu trong [1]. |
