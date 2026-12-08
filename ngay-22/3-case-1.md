@@ -1,31 +1,31 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Công cụ phát hiện văn bản AI (GPT Detectors) thiên lệch với người viết tiếng Anh không bản xứ (Nghiên cứu Đại học Stanford, 2023)
 
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Ngành: **Giáo dục / AI tutor**.
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | 7 công cụ phát hiện văn bản AI (GPT detectors) thương mại và phổ biến được nhóm nghiên cứu Đại học Stanford (Weixin Liang, Mert Yuksekgonul, Yining Mao, Eric Wu, James Zou) đánh giá thực nghiệm |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố ngày 14/07/2023 trên tạp chí *Patterns* (Cell Press) · Mỹ · Đánh giá độ công bằng của các công cụ phát hiện văn bản AI đang được sử dụng trong môi trường học thuật, trường học và tuyển sinh để kiểm tra bài luận của học sinh/sinh viên |
+| 3. AI được dùng để làm gì | Tự động phân loại bài viết tiếng Anh là do con người viết hay do AI (GPT/ChatGPT) tạo ra, chủ yếu dựa trên các chỉ số thống kê như độ khó đoán từ ngữ (*perplexity*), nhằm phát hiện gian lận học thuật |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra trong thực nghiệm kiểm thử và là nguy cơ hiện hữu khi áp dụng vào giáo dục:** 7 công cụ phát hiện AI gắn cờ sai hàng loạt bài luận TOEFL hoàn toàn do người không nói tiếng Anh bản xứ tự viết thành “do AI tạo”, trong khi phân loại gần như chính xác bài luận của học sinh lớp 8 bản xứ Mỹ [1] |
+| 5. Số liệu có nguồn | - `61,22%` là tỷ lệ dương tính giả trung bình trên `7` công cụ phát hiện GPT phổ biến khi chấm `91` bài luận TOEFL do người không nói tiếng Anh bản xứ viết (từ một diễn đàn trực tuyến của người học Trung Quốc), trong khi các công cụ này phân loại chính xác gần như tuyệt đối `88` bài luận của học sinh lớp 8 người Mỹ bản xứ [1].<br>- `19,8%` trong `91` bài luận TOEFL bị **cả 7/7 công cụ** đồng loạt gán nhãn sai là do AI viết [1].<br>- `97,8%` trong `91` bài luận TOEFL bị **ít nhất 1/7 công cụ** gắn cờ sai là do AI viết [1]. |
+| 6. Nguồn | [1] Weixin Liang, Mert Yuksekgonul, Yining Mao, Eric Wu, James Zou · "GPT detectors are biased against non-native English writers" · *Patterns* (Cell Press, bản lưu trữ mở trên PubMed Central) · 14/07/2023 · https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo nguồn [1]): Trên bộ mẫu thực nghiệm gồm `91` bài luận TOEFL và `88` bài luận học sinh lớp 8 Mỹ, 7 công cụ phát hiện GPT phổ biến có tỷ lệ gắn cờ sai trung bình `61,22%` với bài của người không bản xứ (`19,8%` bị cả 7 công cụ gắn cờ sai, `97,8%` bị ít nhất 1 công cụ gắn cờ sai), và cơ chế chấm dựa trên *perplexity* thấp góp phần gây ra sự chênh lệch này.<br>**Nhận định của tôi:** Đây là suy luận của tôi cho bối cảnh trường học: nếu giảng viên hoặc hội đồng tuyển sinh coi điểm báo “AI-generated” từ công cụ là căn cứ kỷ luật mà không đối chiếu bản nháp hay phỏng vấn trực tiếp, học sinh/sinh viên quốc tế sẽ phải gánh bất công kép và mất niềm tin vào quy trình đánh giá.<br>**Chưa có bằng chứng:** Nguồn [1] chỉ đánh giá trên bộ bài luận thu thập sẵn, không thống kê trong thực tế có bao nhiêu học sinh/sinh viên cụ thể đã bị đánh trượt môn, bị kỷ luật hoặc bị loại hồ sơ tuyển sinh chỉ vì 7 công cụ này. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Thời điểm giảng viên hoặc hội đồng tuyển sinh đưa bài luận của học sinh/sinh viên không nói tiếng Anh bản xứ vào công cụ phát hiện AI và dùng nhãn “AI-generated” làm căn cứ nghi ngờ gian lận học thuật **trước khi** trao đổi hoặc kiểm chứng quá trình viết của người học |
+| 2. Stakeholder bị ảnh hưởng | Học sinh, sinh viên không nói tiếng Anh bản xứ (người không trực tiếp vận hành công cụ nhưng chịu hậu quả đánh giá/kỷ luật); gia đình của người học; giảng viên và cán bộ khảo thí (người dùng trực tiếp công cụ); nhà trường và tổ chức giáo dục triển khai công cụ |
+| 3. Failure mode | **Thiên lệch (`Bias / fairness`)** — có căn cứ trực tiếp trong nguồn [1]: `61,22%` bài luận TOEFL của người không bản xứ bị gắn cờ sai là do AI viết trong khi bài học sinh lớp 8 Mỹ bản xứ được phân loại gần như chính xác.<br>**Tin AI quá mức (`Over reliance`)** — nguy cơ phát sinh khi người chấm xem nhãn “AI-generated” là bằng chứng chắc chắn mà không kiểm chứng lại bằng các bằng chứng học tập khác |
+| 4. Layer bắt đầu lỗi | **Model** — có căn cứ trong nguồn [1]: các công cụ phát hiện dựa trên chỉ số *perplexity* (độ khó đoán từ ngữ) của mô hình ngôn ngữ nên nhầm văn phong từ vựng ít đa dạng hơn của người không bản xứ với văn bản do AI sinh.<br>**Giao diện (UX)** — Chưa đủ dữ liệu. Giả thuyết: giao diện các công cụ thường hiển thị nhãn kết luận hoặc phần trăm “AI-generated” mang tính khẳng định mà không cảnh báo nổi bật tỷ lệ dương tính giả cao với người không bản xứ, làm tăng nguy cơ giảng viên tin quá mức. |
+| 5. Harm xảy ra là gì? | - **Học sinh/sinh viên không bản xứ:** Đã xảy ra trong thực nghiệm việc bài viết thật bị dán nhãn sai là do AI tạo [1]; **nguy cơ trong thực tế** bị cáo buộc gian lận oan, bị hạ điểm/trượt môn, mất cơ hội học bổng hoặc nhập học, chịu áp lực tâm lý và tổn thương danh dự.<br>- **Gia đình người học:** Nguy cơ chịu gánh nặng tinh thần và chi phí khiếu nại hoặc học lại nếu con em bị kỷ luật oan.<br>- **Giảng viên / cán bộ khảo thí:** Nguy cơ ra quyết định kỷ luật sai do dựa vào tín hiệu thiên lệch mà không biết, làm rạn nứt quan hệ tin cậy với học sinh.<br>- **Nhà trường / đơn vị giáo dục:** Nguy cơ bị khiếu nại, tranh chấp về phân biệt đối xử và suy giảm uy tín học thuật. |
+| 6. Harm lens | Opportunity loss (nguy cơ mất điểm số, học bổng, cơ hội nhập học) · Dignity loss (tổn hại danh dự, phẩm giá khi bị vu oan gian lận) |
+| 7. Severity | **Cao** — nguồn [1] cảnh báo việc sử dụng các công cụ phát hiện AI thiên lệch trong môi trường học thuật và tuyển sinh có thể dẫn tới cáo buộc gian lận oan và gạt bỏ bất công người viết không bản xứ, tác động trực tiếp đến danh dự và tương lai học tập của người học |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá |
+| 9. Probability | **Cao trong phạm vi mẫu bài luận của người không bản xứ:** theo nguồn [1], tỷ lệ dương tính giả trung bình là `61,22%` trên `7` công cụ, `97,8%` trong `91` bài TOEFL bị ít nhất 1 công cụ gắn cờ sai và `19,8%` bị cả 7/7 công cụ gắn cờ sai |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity đánh giá Cao căn cứ cảnh báo hậu quả trong học thuật và tuyển sinh được nêu ở nguồn [1]. Probability dẫn trực tiếp các tỷ lệ `61,22%`, `97,8%`, `19,8%` đo trên 91 bài TOEFL trong [1] (phạm vi mẫu thực nghiệm; xác suất bị kỷ luật oan ngoài thực tế còn phụ thuộc quy trình kiểm tra của từng trường). Scale và Frequency ghi `Chưa đủ dữ liệu để đánh giá` vì nguồn [1] chỉ thử nghiệm trên bộ mẫu 91 bài TOEFL và 88 bài lớp 8 Mỹ, không công bố tổng số học sinh/sinh viên thực tế bị quét trên toàn cầu hay tần suất xảy ra cáo buộc oan theo từng học kỳ. |
